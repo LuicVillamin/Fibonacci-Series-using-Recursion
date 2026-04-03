@@ -1,0 +1,18 @@
+// Luic Patrick D. Villamin
+//CC 12 - E
+//Intructor: JESSIE CHRISTOPHER LAGROSAS
+// New version and Time submit: 11:25
+
+class Exercise {
+    public static int fib(int n) {
+        if (n == 0) return 0;
+        if (n == 1) return 1;
+        return fib(n - 1) + fib(n - 2); // this where recursive call
+    }
+
+    public static void main(String[] args) {
+        int n = Integer.parseInt(args[0]);
+        System.out.println(fib(n));
+    }
+}
+
